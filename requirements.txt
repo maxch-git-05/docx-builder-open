@@ -1,0 +1,6 @@
+python-docx
+lxml
+pillow
+latex2mathml
+mathml2omml
+tkwry
